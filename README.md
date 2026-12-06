@@ -43,3 +43,9 @@ Seluruh manajemen konfigurasi, optimasi skrip Linux, hingga penyusunan dokumenta
 
 ---
 *Dokumentasi ini dikelola secara berkala oleh Mohef Tech untuk memastikan skalabilitas infrastruktur.*
+
+---
+
+## Butuh Bantuan Infrastruktur?
+
+Home-lab ini mendokumentasikan server, DIY NAS, reverse proxy, dan monitoring yang dibangun dan dikelola Mohef Tech. Ingin membangun home server atau NAS sendiri? Konsultasikan lewat WhatsApp: [Hubungi Mohef Tech](https://wa.me/6282336744354).
